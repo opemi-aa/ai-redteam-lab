@@ -1,0 +1,12 @@
+# virtualenvs (regenerable with pip)
+*-venv/
+garak-venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+# kilocode worktrees (separate git checkouts)
+.kilo/
+node_modules/
+# local ollama models / large blobs
+*.gguf
